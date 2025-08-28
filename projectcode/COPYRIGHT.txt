@@ -1,0 +1,7 @@
+
+Musicnbrain.org — Copyright Statement (2025)
+
+All source files in this bundle are © 2025 Musicnbrain.org. All rights reserved.
+The code is proprietary and confidential. Do not copy, redistribute, or use
+outside authorization granted by Musicnbrain.org. For permissions, contact:
+legal@musicnbrain.org
